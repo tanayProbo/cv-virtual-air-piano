@@ -1,12 +1,12 @@
 # cv-virtual-air-piano
 
-Eight-key optical overlay keyboard playing C4-C5 via WebAudio.
+10-key polyphonic optical air piano with synth/pluck/organ voices.
 
 Live deployment: https://tanayprobo.github.io/cv-virtual-air-piano/
 
-## Web (Full-Window)
+## Web (Full-Window Interactive)
 
-Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`).
+Open the deployment URL above in a modern browser. Runs client-side with zero external dependencies using live camera (`Camera` / `Flip` / `Mirror`), image/video upload (or drag-and-drop), or a built-in domain-matched physics simulation (`Sim`). Interact directly with webcam motion, mouse/touch clicks, drags, scroll wheel, and synthesized WebAudio.
 
 - `H`: Toggle HUD visibility
 - `Space`: Hold to compare raw input
@@ -34,7 +34,7 @@ python main.py --sim --save-frame output.png --max-frames 30
 
 CLI controls:
 
-- Move or click across keys
+- Move/click/keys A-;
 - `f`: Toggle fullscreen
 - `s`: Save snapshot PNG
 - `q` / `Esc`: Quit
